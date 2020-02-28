@@ -3,6 +3,7 @@
 ## Contents
 
 * [Related projects](#related-projects)
+* [Communication](#communication)
 
 * * *
 
@@ -20,4 +21,11 @@ projects are not ready yet but will impove over time:
   with upcoming set of utilities to automate debugging of Samba domain.
   The utilities are intended to be used on client's domain controllers
   and client machines.
+
+
+## Communication
+
+The communication takes place in GitHub Issues, Pull Requests and also
+in ALT Linux Samba mailing list:
+https://lists.altlinux.org/mailman/listinfo/samba
 
