@@ -6,6 +6,7 @@
 * [Quickstart](Quickstart)
 * [Build](Build)
 * [Architecture](Architecture)
+* [Contributing](Contributing)
 
 * * *
 
