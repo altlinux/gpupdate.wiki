@@ -21,6 +21,8 @@
 
 ## General architecture
 
+![General Project Architecture](pic/process/general.svg)
+
 ### Plugins
 
 * **ADP** - runner for **ADP** application.
