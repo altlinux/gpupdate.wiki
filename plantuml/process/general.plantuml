@@ -1,0 +1,44 @@
+@startuml
+
+' hide the spot
+hide circle
+
+' avoid problems with angled crows feet
+skinparam linetype ortho
+
+' Backends
+component [Samba Backend] as samba_backend
+component [FreeIPA Backend] as freeipa_backend
+component [No-Domain Backend] as nodomain_backend
+
+' Storages
+component [SQLite3 Registry] as sqlite_registry
+
+' Frontend
+component [Frontend] as frontend_manager
+
+' Appliers
+component [Control applier] as control_applier
+component [Chromium applier] as chromium_applier
+component [Firefox applier] as firefox_applier
+component [PolicyKit applier] as polkit_applier
+component [GSettings applier] as gsettings_applier
+component [Shortcuts applier] as shortcuts_applier
+component [systemd applier] as systemd_applier
+
+samba_backend -down-> sqlite_registry
+freeipa_backend -down-> sqlite_registry
+nodomain_backend -down-> sqlite_registry
+
+frontend_manager -up-> sqlite_registry
+
+frontend_manager -down-> control_applier
+frontend_manager -down-> chromium_applier
+frontend_manager -down-> firefox_applier
+frontend_manager -down-> polkit_applier
+frontend_manager -down-> gsettings_applier
+frontend_manager -down-> shortcuts_applier
+frontend_manager -down-> systemd_applier
+
+@enduml
+
