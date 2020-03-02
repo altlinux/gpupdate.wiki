@@ -1,0 +1,50 @@
+@startuml
+
+' hide the spot
+hide circle
+
+' avoid problems with angled crows feet
+skinparam linetype ortho
+
+entity "HKLM" as hklm {
+  *id : number <<generated>>
+  --
+  *hive_key : text
+  type : text
+  data : text
+}
+
+entity "HKCU" as hkcu {
+  *id : number <<generated>>
+  --
+  *sid : text
+  hive_key : text
+  type : text
+  data : text
+}
+
+entity "Shortcuts" as shortcuts {
+  *id : number <<generated>>
+  --
+  sid : text
+  path : text
+  shortcut : text
+}
+
+entity "info" as info {
+  *id : number <<generated>>
+  --
+  name : text
+  value : text
+}
+
+entity "Printers" as printers {
+  *id : number <<generated>>
+  --
+  *sid : text
+  name : text
+  printer : text
+}
+
+@enduml
+
