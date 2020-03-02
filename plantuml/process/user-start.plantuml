@@ -1,0 +1,10 @@
+@startuml
+
+(*) --> "systemd --user"
+"systemd --user" --> "gpupdate-user.service"
+"gpupdate-user.service" --> "oddjobd"
+"oddjobd" --> "/usr/sbin/gpoa <username>"
+
+
+@enduml
+

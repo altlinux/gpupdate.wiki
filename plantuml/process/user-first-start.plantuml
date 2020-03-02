@@ -1,0 +1,20 @@
+@startuml
+
+(*) --> "PAM"
+"PAM" --> "pam_oddjobd_gpupdate.so"
+note right: PAM module for synchronous group policy application on login
+"pam_oddjobd_gpupdate.so" --> "/usr/bin/gupdate"
+note right: utility to run GPOA correctly
+"/usr/bin/gupdate" --> "gpupdate.service"
+note right: service for privilege elevation
+"gpupdate.service" --> "/usr/sbin/gpoa"
+note right: utility to fetch and apply settings for machine or user
+
+if "Username parameter" then
+  -down->[passed] "Update policies for user"
+else
+  -down->[missed] "Update policies for machine"
+endif
+
+@enduml
+

@@ -1,0 +1,10 @@
+@startuml
+
+(*) --> "systemd"
+"systemd" --> "oddjobd.service"
+"oddjobd.service" --> "oddjobd"
+"oddjobd" --> "/usr/sbin/gpoa"
+
+
+@enduml
+
