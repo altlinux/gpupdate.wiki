@@ -13,25 +13,24 @@ Add the repository and install the necessary packages (for p9):
 ```
 apt-repo add 241549
 apt-get update
-apt-get install gpupdate oddjob-gpupdate
+apt-get install gpupdate
 ```
 
-Then you have to start two services:
+Then you have to enable group policy applier:
 
 ```
-systemctl enable oddjobd.service
-systemctl enable gpupdate.service
-systemctl start oddjobd.service
-systemctl start gpupdate.service
+gpupdate-setup enable
 ```
 
-To enable policy update for user you have to run the following commands
-from this user's account:
+and reboot the machine.
+
+You may also install graphical tools (parts of **Alterator**):
+
 ```
-systemctl --user enable gpupdate-user.service
-systemctl --user start gpupdate-user.service
+apt-get install alterator-auth alterator-gpupdate
 ```
 
-When your machine is joined to Samba domain you just need to run
-`gpupdate` command in order to update and apply policies.
+In case every service is working as planned, the group policy settings
+will be applied on machine boot (and then every 60 minutes) and on
+user login (and then every 60 minutes) automatically.
 
