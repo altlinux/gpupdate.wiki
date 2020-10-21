@@ -1,0 +1,36 @@
+@startuml
+
+' hide the spot
+hide circle
+
+' avoid problems with angled crows feet
+skinparam linetype ortho
+
+node "Контроллер домена AD" as ad_dc {
+  [Windows Server]
+  [ALT Server]
+}
+
+cloud "Клиенты домена" as dc_clients {
+  node "Клиент 1" as cl1 {
+    component [ALT Workstation] as alt_ws
+  }
+
+  node "Клиент 2" as cl2 {
+    component [Windows] as win
+  }
+
+  node "Клиент 3" as cl3 {
+    component [другая ОС] as other_os
+  }
+}
+
+note right of ad_dc
+  Любой из совместимых контроллеров домена будь то
+  Windows Server 2008R2 или ALT Server
+end note
+
+ad_dc -down-> dc_clients
+
+@enduml
+
