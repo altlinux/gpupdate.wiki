@@ -7,27 +7,55 @@ hide circle
 skinparam linetype ortho
 
 ' Backends
-component [Samba Backend] as samba_backend
-component [FreeIPA Backend] as freeipa_backend
-component [No-Domain Backend] as nodomain_backend
+node "Backends" as backends {
+  component [Samba Backend] as samba_backend
+  component [No-Domain Backend] as nodomain_backend
+}
+
+note right of backends
+  Бэкенды выполняют роль средства вычитывания настроек
+  и не привязаны к конкретному средству их доставки.
+  No-Domain Backend вычитывает настройки с локальной машины в виде файлов
+  Samba Backend вычитывает настройки с контроллера домена Active Directory
+  
+  Бэкенды складывают настройки в хранилище.
+end note
 
 ' Storages
 component [SQLite3 Registry] as sqlite_registry
 
+note right of sqlite_registry
+  Хранилище настроек, которое хранит их независимо от способа
+  их получения. Работает по принципу "реестра".
+end note
+
 ' Frontend
 component [Frontend] as frontend_manager
 
+note right of frontend_manager
+  Фронтенд занимается вычитыванием настроек из хранилища
+  и передаёт их на вход "применялкам" - appliers.
+end note
+
 ' Appliers
-component [Control applier] as control_applier
-component [Chromium applier] as chromium_applier
-component [Firefox applier] as firefox_applier
-component [PolicyKit applier] as polkit_applier
-component [GSettings applier] as gsettings_applier
-component [Shortcuts applier] as shortcuts_applier
-component [systemd applier] as systemd_applier
+node "Appliers" as appliers {
+  component [Control applier] as control_applier
+  component [Chromium applier] as chromium_applier
+  component [Firefox applier] as firefox_applier
+  component [PolicyKit applier] as polkit_applier
+  component [GSettings applier] as gsettings_applier
+  component [Shortcuts applier] as shortcuts_applier
+  component [systemd applier] as systemd_applier
+  component [Folders applier] as folders_applier
+  component [Drives applier] as drives_applier
+}
+
+note top of appliers
+  "Применялки" занимаются тем, что используют необходимые
+  им настройки для установки состояния системы.
+end note
 
 samba_backend -down-> sqlite_registry
-freeipa_backend -down-> sqlite_registry
 nodomain_backend -down-> sqlite_registry
 
 frontend_manager -up-> sqlite_registry
@@ -39,6 +67,7 @@ frontend_manager -down-> polkit_applier
 frontend_manager -down-> gsettings_applier
 frontend_manager -down-> shortcuts_applier
 frontend_manager -down-> systemd_applier
+frontend_manager -down-> folders_applier
+frontend_manager -down-> drives_applier
 
 @enduml
-
