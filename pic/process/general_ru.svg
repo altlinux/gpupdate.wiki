@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="488px" preserveAspectRatio="none" style="width:1979px;height:488px;" version="1.1" viewBox="0 0 1979 488" width="1979px" zoomAndPan="magnify"><defs><filter height="300%" id="f2qsskbwt1gjk" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--MD5=[26655d127d1089e1f82e2ca71732c758]
+cluster backends--><polygon fill="#FFFFFF" filter="url(#f2qsskbwt1gjk)" points="853,16,863,6,1297,6,1297,114,1287,124,853,124,853,16" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1287" x2="1297" y1="16" y2="6"/><line style="stroke: #000000; stroke-width: 1.5;" x1="853" x2="1287" y1="16" y2="16"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1287" x2="1287" y1="16" y2="124"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="77" x="1032.5" y="31.9951">Backends</text><!--MD5=[8794a4d56fb3d9692c78c599e838f381]
+cluster appliers--><polygon fill="#FFFFFF" filter="url(#f2qsskbwt1gjk)" points="216,373.5,226,363.5,1962,363.5,1962,471.5,1952,481.5,216,481.5,216,373.5" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1952" x2="1962" y1="373.5" y2="363.5"/><line style="stroke: #000000; stroke-width: 1.5;" x1="216" x2="1952" y1="373.5" y2="373.5"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1952" x2="1952" y1="373.5" y2="481.5"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="66" x="1052" y="389.4951">Appliers</text><!--MD5=[d4fbeb40eaefbddd6be0917f33ca5ffd]
+entity samba_backend--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="155" x="1117.5" y="54"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="1252.5" y="59"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1250.5" y="61"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1250.5" y="65"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="115" x="1132.5" y="86.9951">Samba Backend</text><!--MD5=[8e400628f550a59c7718d0d0843f9644]
+entity nodomain_backend--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="186" x="896" y="54"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="1062" y="59"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1060" y="61"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1060" y="65"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="146" x="911" y="86.9951">No-Domain Backend</text><!--MD5=[d091a6cf4a821629f640f4b7be61973f]
+entity control_applier--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="149" x="1788.5" y="411.5"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="1917.5" y="416.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1915.5" y="418.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1915.5" y="422.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="109" x="1803.5" y="444.4951">Control applier</text><!--MD5=[c767c503985e55a8fa322c7c8e7cc4cb]
+entity chromium_applier--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="169" x="1584.5" y="411.5"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="1733.5" y="416.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1731.5" y="418.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1731.5" y="422.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="129" x="1599.5" y="444.4951">Chromium applier</text><!--MD5=[47a0f8d8c12375cc326c7a24e04514a2]
+entity firefox_applier--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="145" x="1404.5" y="411.5"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="1529.5" y="416.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1527.5" y="418.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1527.5" y="422.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="105" x="1419.5" y="444.4951">Firefox applier</text><!--MD5=[00afff005a06de42025a23613c2d0416]
+entity polkit_applier--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="158" x="1211" y="411.5"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="1349" y="416.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1347" y="418.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1347" y="422.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="118" x="1226" y="444.4951">PolicyKit applier</text><!--MD5=[d0d506ee9934d0cd28bf3ad7fb89db9b]
+entity gsettings_applier--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="167" x="1008.5" y="411.5"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="1155.5" y="416.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1153.5" y="418.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1153.5" y="422.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="127" x="1023.5" y="444.4951">GSettings applier</text><!--MD5=[e85283a3cf3246b4ff7b48882622227c]
+entity shortcuts_applier--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="165" x="808.5" y="411.5"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="953.5" y="416.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="951.5" y="418.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="951.5" y="422.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="125" x="823.5" y="444.4951">Shortcuts applier</text><!--MD5=[93ecfc28a9d7449766bc7bc3aecf5f58]
+entity systemd_applier--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="156" x="617" y="411.5"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="753" y="416.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="751" y="418.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="751" y="422.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="116" x="632" y="444.4951">systemd applier</text><!--MD5=[aa533823a5ae6908929e266426357675]
+entity folders_applier--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="147" x="434.5" y="411.5"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="561.5" y="416.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="559.5" y="418.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="559.5" y="422.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="107" x="449.5" y="444.4951">Folders applier</text><!--MD5=[f426910b59dd32521fbbbe018cd7048c]
+entity drives_applier--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="140" x="259" y="411.5"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="379" y="416.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="377" y="418.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="377" y="422.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="100" x="274" y="444.4951">Drives applier</text><path d="M1321.5,26.5 L1321.5,127.2969 L1878.5,127.2969 L1878.5,36.5 L1868.5,26.5 L1321.5,26.5 " fill="#FBFB77" filter="url(#f2qsskbwt1gjk)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M1868.5,26.5 L1868.5,36.5 L1878.5,36.5 L1868.5,26.5 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="397" x="1327.5" y="43.5669">Бэкенды выполняют роль средства вычитывания настроек</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="364" x="1327.5" y="58.6997">и не привязаны к конкретному средству их доставки.</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="536" x="1327.5" y="73.8325">No-Domain Backend вычитывает настройки с локальной машины в виде файлов</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="526" x="1327.5" y="88.9653">Samba Backend вычитывает настройки с контроллера домена Active Directory</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="0" x="1331.5" y="104.0981"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="318" x="1327.5" y="119.231">Бэкенды складывают настройки в хранилище.</text><!--MD5=[80fbc6893f68bfe78e9fba49cd2daf10]
+entity sqlite_registry--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="161" x="1011.5" y="187.5"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="1152.5" y="192.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1150.5" y="194.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1150.5" y="198.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="121" x="1026.5" y="220.4951">SQLite3 Registry</text><path d="M1208,190.5 L1208,206.5 L1172.89,210.5 L1208,214.5 L1208,230.7656 A0,0 0 0 0 1208,230.7656 L1666,230.7656 A0,0 0 0 0 1666,230.7656 L1666,200.5 L1656,190.5 L1208,190.5 A0,0 0 0 0 1208,190.5 " fill="#FBFB77" filter="url(#f2qsskbwt1gjk)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M1656,190.5 L1656,200.5 L1666,200.5 L1656,190.5 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="437" x="1214" y="207.5669">Хранилище настроек, которое хранит их независимо от способа</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="322" x="1214" y="222.6997">их получения. Работает по принципу "реестра".</text><!--MD5=[337066aec5f0e309ebd44edfafff5471]
+entity frontend_manager--><rect fill="#FEFECE" filter="url(#f2qsskbwt1gjk)" height="46.2969" style="stroke: #A80036; stroke-width: 1.5;" width="106" x="1039" y="293.5"/><rect fill="#FEFECE" height="10" style="stroke: #A80036; stroke-width: 1.5;" width="15" x="1125" y="298.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1123" y="300.5"/><rect fill="#FEFECE" height="2" style="stroke: #A80036; stroke-width: 1.5;" width="4" x="1123" y="304.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="66" x="1054" y="326.4951">Frontend</text><path d="M1180.5,296.5 L1180.5,312.5 L1145.12,316.5 L1180.5,320.5 L1180.5,336.7656 A0,0 0 0 0 1180.5,336.7656 L1617.5,336.7656 A0,0 0 0 0 1617.5,336.7656 L1617.5,306.5 L1607.5,296.5 L1180.5,296.5 A0,0 0 0 0 1180.5,296.5 " fill="#FBFB77" filter="url(#f2qsskbwt1gjk)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M1607.5,296.5 L1607.5,306.5 L1617.5,306.5 L1607.5,296.5 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="416" x="1186.5" y="313.5669">Фронтенд занимается вычитыванием настроек из хранилища</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="325" x="1186.5" y="328.6997">и передаёт их на вход "применялкам" - appliers.</text><path d="M6,296.5 L6,336.7656 L442,336.7656 L442,306.5 L432,296.5 L6,296.5 " fill="#FBFB77" filter="url(#f2qsskbwt1gjk)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M432,296.5 L432,306.5 L442,306.5 L432,296.5 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="415" x="12" y="313.5669">"Применялки" занимаются тем, что используют необходимые</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="329" x="12" y="328.6997">им настройки для установки состояния системы.</text><!--MD5=[49c7f9bcc577e35f84eec2c5cb7147e3]
+link backends to GMN202003--><path d="M1299.1793,114.5 C1300.0075,114.5 1300.8351,114.5 1301.6623,114.5 C1308.2794,114.5 1314.865,114.5 1321.41,114.5 " fill="none" id="backends-GMN202003" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><!--MD5=[eb01ae4de9be239c59a1eb7a96f40c6b]
+link GMN202024 to appliers--><path d="M224,336.517 C224,340.528 224,344.9741 224,349.6946 C224,352.0549 224,354.4838 224,356.9612 C224,358.1999 224,359.4508 224,360.7112 C224,361.3415 224,361.9741 224,362.6089 C224,362.7675 224,362.9264 224,363.0853 " fill="none" id="GMN202024-appliers" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><!--MD5=[6a0b1bb54612836c4c766411024ba4b3]
+link samba_backend to sqlite_registry--><path d="M1145,100.254 C1145,100.254 1145,182.065 1145,182.065 " fill="none" id="samba_backend-to-sqlite_registry" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="1145,187.065,1149,178.065,1145,182.065,1141,178.065,1145,187.065" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[f20cc9a422d21c2cb0ed0b3c0d39d2e4]
+link nodomain_backend to sqlite_registry--><path d="M1046.75,100.254 C1046.75,100.254 1046.75,182.065 1046.75,182.065 " fill="none" id="nodomain_backend-to-sqlite_registry" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="1046.75,187.065,1050.75,178.065,1046.75,182.065,1042.75,178.065,1046.75,187.065" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[d2d70df594ece12751b6c108494f7d58]
+reverse link sqlite_registry to frontend_manager--><path d="M1092,238.5 C1092,238.5 1092,293.178 1092,293.178 " fill="none" id="sqlite_registry-backto-frontend_manager" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="1092,233.5,1088,242.5,1092,238.5,1096,242.5,1092,233.5" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[841db0e446ee420bde78e308d52c3001]
+link frontend_manager to control_applier--><path d="M1129.86,339.651 C1129.86,346.159 1129.86,351.5 1129.86,351.5 C1129.86,351.5 1833.5,351.5 1833.5,351.5 C1833.5,351.5 1833.5,406.3799 1833.5,406.3799 " fill="none" id="frontend_manager-to-control_applier" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="1833.5,411.3799,1837.5,402.3799,1833.5,406.3799,1829.5,402.3799,1833.5,411.3799" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[d06d9fd98fc79c8906f2ba4b4266da03]
+link frontend_manager to chromium_applier--><path d="M1114.71,339.818 C1114.71,356.31 1114.71,375.5 1114.71,375.5 C1114.71,375.5 1601,375.5 1601,375.5 C1601,375.5 1601,406.1816 1601,406.1816 " fill="none" id="frontend_manager-to-chromium_applier" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="1601,411.1816,1605,402.1816,1601,406.1816,1597,402.1816,1601,411.1816" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[a0bb81f112bba130950d8fc046a9cc7d]
+link frontend_manager to firefox_applier--><path d="M1099.57,339.748 C1099.57,360.455 1099.57,387.5 1099.57,387.5 C1099.57,387.5 1477,387.5 1477,387.5 C1477,387.5 1477,406.2754 1477,406.2754 " fill="none" id="frontend_manager-to-firefox_applier" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="1477,411.2754,1481,402.2754,1477,406.2754,1473,402.2754,1477,411.2754" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[f856b90cf317001ea1cf17c2cb414b26]
+link frontend_manager to polkit_applier--><path d="M1084.43,339.62 C1084.43,364.179 1084.43,399.5 1084.43,399.5 C1084.43,399.5 1290,399.5 1290,399.5 C1290,399.5 1290,406.3494 1290,406.3494 " fill="none" id="frontend_manager-to-polkit_applier" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="1290,411.3494,1294,402.3494,1290,406.3494,1286,402.3494,1290,411.3494" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[3f6350d65a0e52f091e64d5c5d43f6c3]
+link frontend_manager to gsettings_applier--><path d="M1069.29,339.532 C1069.29,339.532 1069.29,406.1231 1069.29,406.1231 " fill="none" id="frontend_manager-to-gsettings_applier" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="1069.29,411.1231,1073.29,402.1231,1069.29,406.1231,1065.29,402.1231,1069.29,411.1231" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[e403fbe2403bc68602856a5c7d2977f4]
+link frontend_manager to shortcuts_applier--><path d="M1038.76,326.5 C993.143,326.5 934.75,326.5 934.75,326.5 C934.75,326.5 934.75,406.3313 934.75,406.3313 " fill="none" id="frontend_manager-to-shortcuts_applier" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="934.75,411.3313,938.75,402.3313,934.75,406.3313,930.75,402.3313,934.75,411.3313" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[32520a7014f4f5958641cf4c26672a69]
+link frontend_manager to systemd_applier--><path d="M1038.87,316.5 C930.692,316.5 695,316.5 695,316.5 C695,316.5 695,406.4683 695,406.4683 " fill="none" id="frontend_manager-to-systemd_applier" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="695,411.4683,699,402.4683,695,406.4683,691,402.4683,695,411.4683" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[e395e08452e4ef3932424693a9776760]
+link frontend_manager to folders_applier--><path d="M1038.97,306.5 C895.727,306.5 511.75,306.5 511.75,306.5 C511.75,306.5 511.75,406.3202 511.75,406.3202 " fill="none" id="frontend_manager-to-folders_applier" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="511.75,411.3202,515.75,402.3202,511.75,406.3202,507.75,402.3202,511.75,411.3202" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[4d22956d3415bcce38af75d90c75821f]
+link frontend_manager to drives_applier--><path d="M1054.14,339.725 C1054.14,351.566 1054.14,363.5 1054.14,363.5 C1054.14,363.5 329,363.5 329,363.5 C329,363.5 329,406.2519 329,406.2519 " fill="none" id="frontend_manager-to-drives_applier" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="329,411.2519,333,402.2519,329,406.2519,325,402.2519,329,411.2519" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[28f63aa74d2b422a287994fa80080652]
+@startuml
+' hide the spot
+hide circle
+
+' avoid problems with angled crows feet
+skinparam linetype ortho
+
+' Backends
+node "Backends" as backends {
+  component [Samba Backend] as samba_backend
+  component [No-Domain Backend] as nodomain_backend
+}
+
+note right of backends
+  Бэкенды выполняют роль средства вычитывания настроек
+  и не привязаны к конкретному средству их доставки.
+  No-Domain Backend вычитывает настройки с локальной машины в виде файлов
+  Samba Backend вычитывает настройки с контроллера домена Active Directory
+  
+  Бэкенды складывают настройки в хранилище.
+end note
+
+' Storages
+component [SQLite3 Registry] as sqlite_registry
+
+note right of sqlite_registry
+  Хранилище настроек, которое хранит их независимо от способа
+  их получения. Работает по принципу "реестра".
+end note
+
+' Frontend
+component [Frontend] as frontend_manager
+
+note right of frontend_manager
+  Фронтенд занимается вычитыванием настроек из хранилища
+  и передаёт их на вход "применялкам" - appliers.
+end note
+
+' Appliers
+node "Appliers" as appliers {
+  component [Control applier] as control_applier
+  component [Chromium applier] as chromium_applier
+  component [Firefox applier] as firefox_applier
+  component [PolicyKit applier] as polkit_applier
+  component [GSettings applier] as gsettings_applier
+  component [Shortcuts applier] as shortcuts_applier
+  component [systemd applier] as systemd_applier
+  component [Folders applier] as folders_applier
+  component [Drives applier] as drives_applier
+}
+
+note top of appliers
+  "Применялки" занимаются тем, что используют необходимые
+  им настройки для установки состояния системы.
+end note
+
+samba_backend -down-> sqlite_registry
+nodomain_backend -down-> sqlite_registry
+
+frontend_manager -up-> sqlite_registry
+
+frontend_manager -down-> control_applier
+frontend_manager -down-> chromium_applier
+frontend_manager -down-> firefox_applier
+frontend_manager -down-> polkit_applier
+frontend_manager -down-> gsettings_applier
+frontend_manager -down-> shortcuts_applier
+frontend_manager -down-> systemd_applier
+frontend_manager -down-> folders_applier
+frontend_manager -down-> drives_applier
+@enduml
+
+@startuml
+hide circle
+
+skinparam linetype ortho
+
+node "Backends" as backends {
+  component [Samba Backend] as samba_backend
+  component [No-Domain Backend] as nodomain_backend
+}
+
+note right of backends
+  Бэкенды выполняют роль средства вычитывания настроек
+  и не привязаны к конкретному средству их доставки.
+  No-Domain Backend вычитывает настройки с локальной машины в виде файлов
+  Samba Backend вычитывает настройки с контроллера домена Active Directory
+  
+  Бэкенды складывают настройки в хранилище.
+end note
+
+component [SQLite3 Registry] as sqlite_registry
+
+note right of sqlite_registry
+  Хранилище настроек, которое хранит их независимо от способа
+  их получения. Работает по принципу "реестра".
+end note
+
+component [Frontend] as frontend_manager
+
+note right of frontend_manager
+  Фронтенд занимается вычитыванием настроек из хранилища
+  и передаёт их на вход "применялкам" - appliers.
+end note
+
+node "Appliers" as appliers {
+  component [Control applier] as control_applier
+  component [Chromium applier] as chromium_applier
+  component [Firefox applier] as firefox_applier
+  component [PolicyKit applier] as polkit_applier
+  component [GSettings applier] as gsettings_applier
+  component [Shortcuts applier] as shortcuts_applier
+  component [systemd applier] as systemd_applier
+  component [Folders applier] as folders_applier
+  component [Drives applier] as drives_applier
+}
+
+note top of appliers
+  "Применялки" занимаются тем, что используют необходимые
+  им настройки для установки состояния системы.
+end note
+
+samba_backend -down-> sqlite_registry
+nodomain_backend -down-> sqlite_registry
+
+frontend_manager -up-> sqlite_registry
+
+frontend_manager -down-> control_applier
+frontend_manager -down-> chromium_applier
+frontend_manager -down-> firefox_applier
+frontend_manager -down-> polkit_applier
+frontend_manager -down-> gsettings_applier
+frontend_manager -down-> shortcuts_applier
+frontend_manager -down-> systemd_applier
+frontend_manager -down-> folders_applier
+frontend_manager -down-> drives_applier
+@enduml
+
+PlantUML version 1.2020.20beta3(Unknown compile time)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

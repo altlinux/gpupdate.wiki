@@ -1,0 +1,18 @@
+@startuml
+salt
+{^"Login dialog"
+  Domain | "Domain name"
+  Site   | "Site"
+
+  Domain Controller
+  {SI
+  DC1
+  DC2
+  DC3
+  .
+  }
+
+  [Cancel] | [OK]
+}
+@enduml
+

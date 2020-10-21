@@ -1,0 +1,28 @@
+@startuml
+salt
+{^"ADMC"
+{* Файл | Вид | Опции }
+.
+{T#
++ <&aperture> domain
+++ <&aperture> Builtin
+++ <&folder> Computers
+++ <&folder> <b> Users
+++ <&folder> ForeignSecurityProncipal
+++ <&folder> Managed Service Accounts
+} |
+{T
++ .
+} |
+{
+  {SI
+    User1
+    User2
+    .
+    .
+    .
+  }
+}
+}
+@enduml
+
