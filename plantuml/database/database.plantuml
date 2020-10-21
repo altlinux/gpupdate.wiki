@@ -12,6 +12,7 @@ entity "HKLM" as hklm {
   *hive_key : text
   type : text
   data : text
+  policy_name : text
 }
 
 entity "HKCU" as hkcu {
@@ -21,6 +22,7 @@ entity "HKCU" as hkcu {
   hive_key : text
   type : text
   data : text
+  policy_name : text
 }
 
 entity "Shortcuts" as shortcuts {
@@ -29,6 +31,7 @@ entity "Shortcuts" as shortcuts {
   sid : text
   path : text
   shortcut : text
+  policy_name : text
 }
 
 entity "info" as info {
@@ -44,6 +47,30 @@ entity "Printers" as printers {
   *sid : text
   name : text
   printer : text
+  policy_name : text
+}
+
+entity "Drives" as drives {
+  *id : number <<generated>>
+  --
+  *sid : text
+  login : text
+  password : text
+  dir : text
+  policy_name : text
+  path : text
+}
+
+entity "Folders" as folders {
+  *id : number <<generated>>
+  --
+  *sid : text
+  path : text
+  policy_name : text
+  action : text
+  delete_folder : text
+  delete_sub_folders : text
+  delete_files : text
 }
 
 @enduml
