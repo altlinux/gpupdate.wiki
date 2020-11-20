@@ -1,0 +1,20 @@
+@startuml
+
+(*) --> "PAM"
+"PAM" --> "pam_oddjobd_gpupdate.so"
+note right: PAM модуль для синхронного применения групповых политик
+"pam_oddjobd_gpupdate.so" --> "/usr/bin/gupdate"
+note right: утилита для корректного запуска GPOA
+"/usr/bin/gupdate" --> "gpupdate.service"
+note right: Системная служба для повышения привилегий
+"gpupdate.service" --> "/usr/sbin/gpoa"
+note right: Утилита для репликации и применения машинных и пользовательских настроек
+
+if "Параметр - имя пользователя" then
+  -down->[Передано] "Обновление настроек пользователя"
+else
+  -down->[Пропущено] "Обновление настроек машины"
+endif
+
+@enduml
+
