@@ -8,10 +8,9 @@
 
 ## ALT Linux Quickstart
 
-Add the repository and install the necessary packages (for p9):
+Install the necessary packages (for p9):
 
 ```
-apt-repo add 241549
 apt-get update
 apt-get install gpupdate
 ```
